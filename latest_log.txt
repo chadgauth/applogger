@@ -1,0 +1,72 @@
+AppLogger Report
+Package: callfilter.app
+Generated: 2026-02-21 05:37:35.576
+Total Entries: 22
+================================================================================
+
+[2026-02-21 05:32:00.821] [SYSTEM] [main]
+=== Logging Started ===
+
+[2026-02-21 05:32:00.821] [SYSTEM] [main]
+Package: callfilter.app
+
+[2026-02-21 05:32:00.822] [SYSTEM] [main]
+Time: 2026-02-21 05:32:00.821
+
+[2026-02-21 05:32:09.234] [SYSTEM] [main]
+Log exported to: /storage/emulated/0/Download/applogger_callfilter.app_1771673529182.txt
+
+[2026-02-21 05:32:17.470] [LIFECYCLE] [main]
+Activity Created: callfilter.app.RuleOrderActivity
+
+[2026-02-21 05:32:17.476] [LIFECYCLE] [main]
+Activity Resumed: callfilter.app.RuleOrderActivity
+
+[2026-02-21 05:32:19.166] [SYSTEM] [main]
+=== Logging Stopped ===
+
+[2026-02-21 05:32:19.167] [SYSTEM] [main]
+Duration: 18.345 seconds
+
+[2026-02-21 05:32:19.167] [SYSTEM] [main]
+Total entries: 8
+
+[2026-02-21 05:32:21.500] [SYSTEM] [main]
+Log exported to: /storage/emulated/0/Download/applogger_callfilter.app_1771673541477.txt
+
+[2026-02-21 05:35:42.919] [SYSTEM] [main]
+=== Logging Started ===
+
+[2026-02-21 05:35:42.919] [SYSTEM] [main]
+Package: callfilter.app
+
+[2026-02-21 05:35:42.920] [SYSTEM] [main]
+Time: 2026-02-21 05:35:42.919
+
+[2026-02-21 05:36:01.952] [SYSTEM] [main]
+=== Logging Stopped ===
+
+[2026-02-21 05:36:01.952] [SYSTEM] [main]
+Duration: 19.033 seconds
+
+[2026-02-21 05:36:01.952] [SYSTEM] [main]
+Total entries: 15
+
+[2026-02-21 05:37:27.225] [SYSTEM] [main]
+=== Logging Started ===
+
+[2026-02-21 05:37:27.225] [SYSTEM] [main]
+Package: callfilter.app
+
+[2026-02-21 05:37:27.225] [SYSTEM] [main]
+Time: 2026-02-21 05:37:27.225
+
+[2026-02-21 05:37:34.610] [SYSTEM] [main]
+=== Logging Stopped ===
+
+[2026-02-21 05:37:34.610] [SYSTEM] [main]
+Duration: 7.385 seconds
+
+[2026-02-21 05:37:34.610] [SYSTEM] [main]
+Total entries: 21
+

@@ -20,6 +20,9 @@ public class UILogger {
         // Hook View.OnClickListener
         hookClicks();
         
+        // Hook OnClickListener.onClick() directly
+        hookOnClickListener(lpparam);
+        
         // Hook text input
         hookTextInput();
     }
@@ -37,7 +40,26 @@ public class UILogger {
                     logManager.logUI("CLICK", viewInfo, null);
                 }
             });
+     
+    
+    private static void hookOnClickListener(XC_LoadPackage.LoadPackageParam lpparam) {
+        try {
+            XposedHelpers.findAndHookMethod(View.OnClickListener.class, "onClick", View.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) throws Throwable {
+                    if (logManager == null || !logManager.isLogging()) return;
+                    
+                    View view = (View) param.args[0];
+                    String viewInfo = getViewInfo(view);
+                    String listenerClass = param.thisObject.getClass().getName();
+                    
+                    logManager.logUI("ONCLICK", viewInfo, "Listener: " + listenerClass);
+                }
+            });
         } catch (Throwable t) {
+            XposedBridge.log("AppLogger: Failed to hook OnClickListener: " + t.getMessage());
+        }
+    }   } catch (Throwable t) {
             XposedBridge.log("AppLogger: Failed to hook clicks: " + t.getMessage());
         }
     }

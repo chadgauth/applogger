@@ -144,6 +144,16 @@ public class LoggerOverlay {
             btn.setBackgroundColor(Color.parseColor("#2196F3"));
             statusText.setText("⏸️ Stopped");
             stopUpdateTimer();
+            
+            // Auto-export and clear
+            if (logManager.getLogCount() > 3) { // Only export if there's actual data beyond system messages
+                String path = logManager.exportLogs();
+                if (path != null) {
+                    Toast.makeText(context, "Auto-exported to:\n" + path, Toast.LENGTH_LONG).show();
+                    logManager.clear();
+                    updateCount();
+                }
+            }
         }
     }
     

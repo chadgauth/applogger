@@ -68,6 +68,12 @@ public class MainHook implements IXposedHookLoadPackage {
         // Hook UI interactions
         UILogger.hookUIInteractions(lpparam, logManager);
         
+        // Hook Fragments (for tab switches)
+        FragmentLogger.hookFragmentLifecycle(lpparam, logManager);
+        
+        // Hook database operations
+        DatabaseLogger.hookDatabaseOperations(lpparam, logManager);
+        
         // Hook method calls (selective - only when logging is active)
         MethodLogger.hookMethodCalls(lpparam, logManager);
     }
