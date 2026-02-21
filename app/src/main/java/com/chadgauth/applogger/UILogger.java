@@ -40,7 +40,10 @@ public class UILogger {
                     logManager.logUI("CLICK", viewInfo, null);
                 }
             });
-     
+        } catch (Throwable t) {
+            XposedBridge.log("AppLogger: Failed to hook clicks: " + t.getMessage());
+        }
+    }
     
     private static void hookOnClickListener(XC_LoadPackage.LoadPackageParam lpparam) {
         try {
@@ -58,9 +61,6 @@ public class UILogger {
             });
         } catch (Throwable t) {
             XposedBridge.log("AppLogger: Failed to hook OnClickListener: " + t.getMessage());
-        }
-    }   } catch (Throwable t) {
-            XposedBridge.log("AppLogger: Failed to hook clicks: " + t.getMessage());
         }
     }
     
