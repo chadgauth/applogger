@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppLogger</string>
+    <string name="module_description">Development tool to log app activities, network traffic, and method calls</string>
+    
+    <!-- Floating UI -->
+    <string name="logger_start">Start Logging</string>
+    <string name="logger_stop">Stop Logging</string>
+    <string name="logger_export">Export Log</string>
+    <string name="logger_clear">Clear</string>
+    <string name="logger_active">📝 Logging Active</string>
+    <string name="logger_inactive">⏸️ Logger Ready</string>
+    
+    <!-- Scope -->
+    <string-array name="xposed_scope">
+        <!-- Empty = hooks all apps -->
+    </string-array>
+</resources>
